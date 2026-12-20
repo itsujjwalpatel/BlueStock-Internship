@@ -1,0 +1,124 @@
+{
+    "dataset_summary": [
+        {
+            "dataset": "aum_by_fund_house.csv",
+            "rows": 90,
+            "columns": 5,
+            "missing_cells": 0,
+            "duplicate_rows": 0
+        },
+        {
+            "dataset": "scheme_performance.csv",
+            "rows": 40,
+            "columns": 19,
+            "missing_cells": 0,
+            "duplicate_rows": 0
+        },
+        {
+            "dataset": "industry_folio_count.csv",
+            "rows": 21,
+            "columns": 6,
+            "missing_cells": 0,
+            "duplicate_rows": 0
+        },
+        {
+            "dataset": "category_inflows.csv",
+            "rows": 144,
+            "columns": 3,
+            "missing_cells": 0,
+            "duplicate_rows": 0
+        },
+        {
+            "dataset": "monthly_sip_inflows.csv",
+            "rows": 48,
+            "columns": 6,
+            "missing_cells": 12,
+            "duplicate_rows": 0
+        },
+        {
+            "dataset": "nav_history.csv",
+            "rows": 46000,
+            "columns": 3,
+            "missing_cells": 0,
+            "duplicate_rows": 0
+        },
+        {
+            "dataset": "fund_master.csv",
+            "rows": 40,
+            "columns": 15,
+            "missing_cells": 0,
+            "duplicate_rows": 0
+        },
+        {
+            "dataset": "benchmark_indices.csv",
+            "rows": 8050,
+            "columns": 3,
+            "missing_cells": 0,
+            "duplicate_rows": 0
+        },
+        {
+            "dataset": "portfolio_holdings.csv",
+            "rows": 322,
+            "columns": 8,
+            "missing_cells": 0,
+            "duplicate_rows": 0
+        },
+        {
+            "dataset": "investor_transactions.csv",
+            "rows": 32778,
+            "columns": 13,
+            "missing_cells": 0,
+            "duplicate_rows": 0
+        }
+    ],
+    "amfi_validation": {
+        "fund_master_unique_codes": 40,
+        "nav_history_unique_codes": 40,
+        "missing_in_nav_history": [],
+        "extra_in_nav_history": [],
+        "duplicate_amfi_codes_in_fund_master": 0,
+        "duplicate_amfi_code_date_pairs_in_nav_history": 0
+    },
+    "fund_master": {
+        "unique_fund_houses": 10,
+        "categories": [
+            "Debt",
+            "Equity"
+        ],
+        "sub_categories": [
+            "ELSS",
+            "Flexi Cap",
+            "Gilt",
+            "Index",
+            "Index/ETF",
+            "Large & Mid Cap",
+            "Large Cap",
+            "Liquid",
+            "Mid Cap",
+            "Short Duration",
+            "Small Cap",
+            "Value"
+        ],
+        "risk_grades": [
+            "High",
+            "Low",
+            "Moderate",
+            "Moderately High",
+            "Very High"
+        ]
+    },
+    "monthly_sip_missing_yoy_months": [
+        "2022-01",
+        "2022-02",
+        "2022-03",
+        "2022-04",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-10",
+        "2022-11",
+        "2022-12"
+    ]
+}
